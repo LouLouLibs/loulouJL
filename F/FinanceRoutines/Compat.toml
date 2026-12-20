@@ -32,7 +32,12 @@ WeakRefStrings = "1.4.0-1"
 Statistics = "1"
 
 ["0.5.1-0"]
-BazerData = "0.7-0.8"
 CSV = "1"
 Roots = "2.2.0-3"
 WeakRefStrings = "1.4.0-2"
+
+["0.5.1-0.6.2"]
+BazerData = "0.7-0.8"
+
+["0.6.3-0"]
+BazerData = "0.7-0.9"
